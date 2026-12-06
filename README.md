@@ -1,2 +1,2 @@
 # Dependencia-tecnologica
-prueba dfe uso html y css
+prueba de uso html y css
