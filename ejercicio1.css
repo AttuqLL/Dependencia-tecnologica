@@ -1,0 +1,22 @@
+body {
+    font-family: Arial,  sans-serif; /* Familia de fuentes */
+    font-size: 11px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #d4a7a7; /* El color del fondo de la página web */
+    color: #333333; /* El color del texto*/ 
+    align-content: center;
+    text-align: center;
+}
+h1 {
+    color: #12551255; /* El color de la cabecera */
+    font-size: 24px; /* El tamaño de la fuente de la cabecera */
+    font-family: Georgia, serif; /* La familia tipográfica utilizada en la cabecera */
+    
+}
+h3{
+    color:#12551255;
+}
+ul{
+    margin-left: 500px;
+    padding-right: 550px;
+    color: rgb(241, 217, 159);
+}
